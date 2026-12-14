@@ -1,0 +1,469 @@
+{
+  "results": {
+    "semantic": {
+      "recall": 0.9166666666666666,
+      "mrr": 0.7534722222222222,
+      "ndcg": 0.8095273305169476,
+      "p50": 11.992032000080144,
+      "p95": 14.752165850120491
+    },
+    "keyword": {
+      "recall": 0.7291666666666666,
+      "mrr": 0.524702380952381,
+      "ndcg": 0.5863245085208676,
+      "p50": 0.2623520000497592,
+      "p95": 0.34287719993244536
+    },
+    "hybrid": {
+      "recall": 0.8333333333333334,
+      "mrr": 0.692526455026455,
+      "ndcg": 0.7467302885248008,
+      "p50": 12.266382500001782,
+      "p95": 14.597796150030717
+    }
+  },
+  "cases": [
+    {
+      "query": "What made the Apollo 8 crew feel sick when moving around?",
+      "doc": "apollo-8-report",
+      "pages": [
+        220
+      ],
+      "ranks": {
+        "semantic": [
+          1
+        ],
+        "keyword": [],
+        "hybrid": []
+      }
+    },
+    {
+      "query": "Which Apollo 8 windows fogged up?",
+      "doc": "apollo-8-report",
+      "pages": [
+        90,
+        189
+      ],
+      "ranks": {
+        "semantic": [
+          1,
+          2
+        ],
+        "keyword": [
+          3
+        ],
+        "hybrid": [
+          1,
+          6
+        ]
+      }
+    },
+    {
+      "query": "How did the charring of the heat shield on Apollo 8 compare with Apollo 4?",
+      "doc": "apollo-8-report",
+      "pages": [
+        99
+      ],
+      "ranks": {
+        "semantic": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "query": "How wide were the main parachutes described in the Apollo 8 press kit?",
+      "doc": "apollo-8-press",
+      "pages": [
+        53
+      ],
+      "ranks": {
+        "semantic": [
+          3
+        ],
+        "keyword": [
+          2
+        ],
+        "hybrid": [
+          2
+        ]
+      }
+    },
+    {
+      "query": "When did the Apollo 11 commander first set foot on the Moon?",
+      "doc": "apollo-11-report",
+      "pages": [
+        13
+      ],
+      "ranks": {
+        "semantic": [
+          6
+        ],
+        "keyword": [],
+        "hybrid": [
+          7
+        ]
+      }
+    },
+    {
+      "query": "How deep did the Apollo 11 flagpole go into the ground?",
+      "doc": "apollo-11-report",
+      "pages": [
+        146
+      ],
+      "ranks": {
+        "semantic": [
+          2
+        ],
+        "keyword": [
+          2
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "query": "Why was a 21 day quarantine planned for Apollo 11?",
+      "doc": "apollo-11-report",
+      "pages": [
+        176
+      ],
+      "ranks": {
+        "semantic": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "query": "What protected the Apollo 11 sample area against contamination according to the press kit?",
+      "doc": "apollo-11-press",
+      "pages": [
+        69
+      ],
+      "ranks": {
+        "semantic": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "query": "How many seconds into the Apollo 12 flight did lightning strike?",
+      "doc": "apollo-12-report",
+      "pages": [
+        9
+      ],
+      "ranks": {
+        "semantic": [
+          2
+        ],
+        "keyword": [
+          4
+        ],
+        "hybrid": [
+          3
+        ]
+      }
+    },
+    {
+      "query": "What caused the Apollo 12 TV camera to stop working?",
+      "doc": "apollo-12-report",
+      "pages": [
+        135,
+        180
+      ],
+      "ranks": {
+        "semantic": [
+          2
+        ],
+        "keyword": [],
+        "hybrid": [
+          5
+        ]
+      }
+    },
+    {
+      "query": "Why did lunar dust stick to everything on Apollo 12?",
+      "doc": "apollo-12-report",
+      "pages": [
+        109
+      ],
+      "ranks": {
+        "semantic": [
+          1
+        ],
+        "keyword": [
+          3
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "query": "How did the Apollo 12 astronauts remove the scoop from Surveyor?",
+      "doc": "apollo-12-report",
+      "pages": [
+        176
+      ],
+      "ranks": {
+        "semantic": [
+          1
+        ],
+        "keyword": [
+          2
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "query": "How cold did the Apollo 13 command module get with the power off?",
+      "doc": "apollo-13-report",
+      "pages": [
+        34
+      ],
+      "ranks": {
+        "semantic": [
+          1
+        ],
+        "keyword": [],
+        "hybrid": [
+          2
+        ]
+      }
+    },
+    {
+      "query": "How long were the Apollo 13 tank heaters left on during detanking?",
+      "doc": "apollo-13-report",
+      "pages": [
+        24
+      ],
+      "ranks": {
+        "semantic": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "query": "Where did the Apollo 13 crew get drinking water after 124 hours?",
+      "doc": "apollo-13-report",
+      "pages": [
+        43
+      ],
+      "ranks": {
+        "semantic": [
+          2
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "query": "Where was Apollo 13 supposed to land relative to Fra Mauro crater?",
+      "doc": "apollo-13-press",
+      "pages": [
+        73
+      ],
+      "ranks": {
+        "semantic": [
+          1
+        ],
+        "keyword": [
+          5
+        ],
+        "hybrid": [
+          2
+        ]
+      }
+    },
+    {
+      "query": "When did the Apollo 15 rover regain front wheel steering?",
+      "doc": "apollo-15-report",
+      "pages": [
+        106,
+        108
+      ],
+      "ranks": {
+        "semantic": [
+          2,
+          3
+        ],
+        "keyword": [
+          3,
+          4
+        ],
+        "hybrid": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "query": "Why were the Apollo 15 seat belts hard to fasten?",
+      "doc": "apollo-15-report",
+      "pages": [
+        110
+      ],
+      "ranks": {
+        "semantic": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "query": "At what height did an Apollo 15 parachute collapse?",
+      "doc": "apollo-15-report",
+      "pages": [
+        61
+      ],
+      "ranks": {
+        "semantic": [
+          3
+        ],
+        "keyword": [
+          7
+        ],
+        "hybrid": [
+          2
+        ]
+      }
+    },
+    {
+      "query": "What made the deep core sample hard to extract on Apollo 15?",
+      "doc": "apollo-15-report",
+      "pages": [
+        133
+      ],
+      "ranks": {
+        "semantic": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "query": "What did the Apollo 17 crew make a replacement fender out of?",
+      "doc": "apollo-17-report",
+      "pages": [
+        131,
+        156
+      ],
+      "ranks": {
+        "semantic": [
+          4,
+          7
+        ],
+        "keyword": [
+          2,
+          4
+        ],
+        "hybrid": [
+          2,
+          5
+        ]
+      }
+    },
+    {
+      "query": "Where did Apollo 17 find orange material?",
+      "doc": "apollo-17-report",
+      "pages": [
+        152
+      ],
+      "ranks": {
+        "semantic": [
+          1
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    },
+    {
+      "query": "What medicine did the Apollo 17 crew take to help them sleep?",
+      "doc": "apollo-17-report",
+      "pages": [
+        217
+      ],
+      "ranks": {
+        "semantic": [
+          1
+        ],
+        "keyword": [],
+        "hybrid": [
+          9
+        ]
+      }
+    },
+    {
+      "query": "What two theories did the Apollo 17 press kit offer for flashes of light?",
+      "doc": "apollo-17-press",
+      "pages": [
+        106
+      ],
+      "ranks": {
+        "semantic": [
+          2
+        ],
+        "keyword": [
+          1
+        ],
+        "hybrid": [
+          1
+        ]
+      }
+    }
+  ],
+  "repeats": 5,
+  "cpu": "AMD Ryzen 9 8945HS w/ Radeon 780M Graphics",
+  "build_quota": null,
+  "threads": 6,
+  "index": {
+    "extract": 5.570829737999929,
+    "embed": 174.5873617310001,
+    "faiss": 0.0012718230000245967
+  },
+  "count": 8293
+}
