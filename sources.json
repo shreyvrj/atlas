@@ -1,0 +1,163 @@
+{
+  "documents": [
+    {
+      "path": "data/documents/apollo-8-report.pdf",
+      "url": "https://ntrs.nasa.gov/api/citations/19700033031/downloads/19700033031.pdf?attachment=true",
+      "sha256": "da1ad9834b9d6906931bc28717be29a01f74a6de99151d86ceb165ef37157d03",
+      "id": "apollo-8-report",
+      "mission": 8,
+      "year": 1968,
+      "kind": "report",
+      "title": "Apollo 8 Mission Report"
+    },
+    {
+      "path": "data/documents/apollo-8-press.pdf",
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/a/Apollo_08.pdf",
+      "sha256": "fb5ba158821c989460f1a84c8efa85d459988529409585d78967f758b4462947",
+      "id": "apollo-8-press",
+      "mission": 8,
+      "year": 1968,
+      "kind": "press",
+      "title": "Apollo 8 Press Kit"
+    },
+    {
+      "path": "data/documents/apollo-11-report.pdf",
+      "url": "https://ntrs.nasa.gov/api/citations/19710015566/downloads/19710015566.pdf?attachment=true",
+      "sha256": "8b7192503c5b74dc1bc9686b6bd84560f6bbbf14fa851449ddd8ddaad6137d5d",
+      "id": "apollo-11-report",
+      "mission": 11,
+      "year": 1969,
+      "kind": "report",
+      "title": "Apollo 11 Mission Report"
+    },
+    {
+      "path": "data/documents/apollo-11-press.pdf",
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/a/Apollo_11.pdf",
+      "sha256": "fcb1ae7a88e5251559dde0b7d51ec71f06795cf78f64491aa9594fdf9ca89334",
+      "id": "apollo-11-press",
+      "mission": 11,
+      "year": 1969,
+      "kind": "press",
+      "title": "Apollo 11 Press Kit"
+    },
+    {
+      "path": "data/documents/apollo-12-report.pdf",
+      "url": "https://ntrs.nasa.gov/api/citations/19760072997/downloads/19760072997.pdf?attachment=true",
+      "sha256": "37dfea123ed123e4f495a0acff0b49796201a79229922e4b9e11231d85c67fca",
+      "id": "apollo-12-report",
+      "mission": 12,
+      "year": 1969,
+      "kind": "report",
+      "title": "Apollo 12 Mission Report"
+    },
+    {
+      "path": "data/documents/apollo-13-report.pdf",
+      "url": "https://ntrs.nasa.gov/api/citations/19710003598/downloads/19710003598.pdf?attachment=true",
+      "sha256": "f6941eaeabf8d611d3da88853923d7e85a8f578c577b02b7e65ba9d92bb54988",
+      "id": "apollo-13-report",
+      "mission": 13,
+      "year": 1970,
+      "kind": "report",
+      "title": "Apollo 13 Mission Report"
+    },
+    {
+      "path": "data/documents/apollo-13-press.pdf",
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/a/Apollo_13.pdf",
+      "sha256": "a508d3ace9e64486c1d26bcf4c2fb5593c90c35afec05357896f9abdb5845005",
+      "id": "apollo-13-press",
+      "mission": 13,
+      "year": 1970,
+      "kind": "press",
+      "title": "Apollo 13 Press Kit"
+    },
+    {
+      "path": "data/documents/apollo-15-report.pdf",
+      "url": "https://ntrs.nasa.gov/api/citations/19720021182/downloads/19720021182.pdf?attachment=true",
+      "sha256": "a81bec448dff537519c6f893b41767c7c06b5c35e01fae56581b49b019283d61",
+      "id": "apollo-15-report",
+      "mission": 15,
+      "year": 1971,
+      "kind": "report",
+      "title": "Apollo 15 Mission Report"
+    },
+    {
+      "path": "data/documents/apollo-17-report.pdf",
+      "url": "https://ntrs.nasa.gov/api/citations/19730015117/downloads/19730015117.pdf?attachment=true",
+      "sha256": "198678144d0a2cf6ef31a8e02d0935e3f4d52b1d6dea26de120df810687e4872",
+      "id": "apollo-17-report",
+      "mission": 17,
+      "year": 1972,
+      "kind": "report",
+      "title": "Apollo 17 Mission Report"
+    },
+    {
+      "path": "data/documents/apollo-17-press.pdf",
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/a/Apollo_17.pdf",
+      "sha256": "e1a14a4df1a7cc0834d94d7ca53e0c936f6af7436f0f50d17c100c828c2fa643",
+      "id": "apollo-17-press",
+      "mission": 17,
+      "year": 1972,
+      "kind": "press",
+      "title": "Apollo 17 Press Kit"
+    }
+  ],
+  "model": [
+    {
+      "path": "data/model/1_Pooling/config.json",
+      "url": "https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/1_Pooling/config.json?download=true",
+      "sha256": "d1caf60c96f5fba2157c0c26b76d80818fad6cf0b8eb5e73ec372ff9818eba5c"
+    },
+    {
+      "path": "data/model/config.json",
+      "url": "https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json?download=true",
+      "sha256": "094f8e891b932f2000c92cfc663bac4c62069f5d8af5b5278c4306aef3084750"
+    },
+    {
+      "path": "data/model/config_sentence_transformers.json",
+      "url": "https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config_sentence_transformers.json?download=true",
+      "sha256": "940d5f50db195fa6e5e6a4f122c095f77880de259d74b14a65779ed48bdd7c56"
+    },
+    {
+      "path": "data/model/model.safetensors",
+      "url": "https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/model.safetensors?download=true",
+      "sha256": "3c9f31665447c8911517620762200d2245a2518d6e7208acc78cd9db317e21ad"
+    },
+    {
+      "path": "data/model/modules.json",
+      "url": "https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/modules.json?download=true",
+      "sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf"
+    },
+    {
+      "path": "data/model/sentence_bert_config.json",
+      "url": "https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/sentence_bert_config.json?download=true",
+      "sha256": "84e39fda68ccbff05bfa723ae9c0e70e23e2ec373b76e0f8c6e71af72a693cbf"
+    },
+    {
+      "path": "data/model/special_tokens_map.json",
+      "url": "https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/special_tokens_map.json?download=true",
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3"
+    },
+    {
+      "path": "data/model/tokenizer.json",
+      "url": "https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/tokenizer.json?download=true",
+      "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+    },
+    {
+      "path": "data/model/tokenizer_config.json",
+      "url": "https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/tokenizer_config.json?download=true",
+      "sha256": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3"
+    },
+    {
+      "path": "data/model/vocab.txt",
+      "url": "https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/vocab.txt?download=true",
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    }
+  ],
+  "web": [
+    {
+      "path": "web/public/model/model_quantized.onnx",
+      "url": "https://huggingface.co/Xenova/bge-small-en-v1.5/resolve/ea104dacec62c0de699686887e3f920caeb4f3e3/onnx/model_quantized.onnx?download=true",
+      "sha256": "6c9c6101a956d62dfb5e7190c538226c0c5bb9cb27b651234b6df063ee7dbfe4"
+    }
+  ]
+}

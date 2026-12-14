@@ -1,0 +1,10 @@
+services:
+  atlas:
+    build: .
+    ports:
+      - "127.0.0.1:${ATLAS_PORT:-8000}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://localhost:8000/api/health')"]
+      interval: 5s
+      timeout: 4s
+      retries: 12

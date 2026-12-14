@@ -1,0 +1,12 @@
+.git
+.local
+.impeccable
+**/__pycache__
+*.md
+data
+web/dist
+web/public/archive
+web/public/model
+web/node_modules
+web/test-results
+web/public/pdf
